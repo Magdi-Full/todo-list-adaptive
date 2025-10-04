@@ -1,0 +1,32 @@
+@media (max-width: 768px) {
+  .todo {
+    max-width: 400px;
+    .info {
+      input {
+        max-width: 300px;
+      }
+      button {
+        max-width: 40px;
+        padding: 5px;
+      }
+    }
+  }
+}
+
+@media (max-width: 425px) {
+  .todo {
+    max-width: 250px;
+    .info {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      input {
+        max-width: 210px;
+      }
+      button {
+        max-width: 210px;
+      }
+    }
+  }
+}
